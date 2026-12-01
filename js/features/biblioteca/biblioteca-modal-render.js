@@ -275,13 +275,13 @@ function renderBibliotecaExamModal() {
       </section>
 
       ${errorHtml}
+    </div>
 
-      <div class="bib-exam-actions">
-        <button type="button" id="bib-exam-cancel" class="bib-exam-cancel">Cancelar</button>
-        <button type="button" id="bib-exam-submit" class="bib-exam-submit" ${state.submitting ? "disabled" : ""}>
-          ${state.submitting ? "Iniciando..." : "Crear examen de unidad con los temas"}
-        </button>
-      </div>
+    <div class="bib-exam-actions">
+      <button type="button" id="bib-exam-cancel" class="bib-exam-cancel">Cancelar</button>
+      <button type="button" id="bib-exam-submit" class="bib-exam-submit" ${state.submitting ? "disabled" : ""}>
+        ${state.submitting ? "Iniciando..." : "Crear examen de unidad con los temas"}
+      </button>
     </div>
   `;
 
