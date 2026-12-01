@@ -1249,16 +1249,26 @@
 }
 
 .biblioteca-exam-create-card {
+  display: flex;
+  flex-direction: column;
   width: min(90vw, 720px);
   max-width: 720px;
-  max-height: calc(100vh - 4rem);
+  max-height: calc(100vh - 2rem);
+  max-height: calc(100dvh - 2rem);
   overflow: hidden;
   border-radius: 1.35rem;
   padding: 1rem;
 }
 
+#biblioteca-exam-modal .biblioteca-modal-shell {
+  align-items: center;
+  overflow: hidden;
+  padding: 1rem;
+}
+
 .bib-exam-head {
   display: flex;
+  flex: 0 0 auto;
   align-items: flex-start;
   justify-content: space-between;
   gap: 1.5rem;
@@ -1311,10 +1321,14 @@
 }
 
 .bib-exam-content {
+  flex: 1 1 auto;
   margin-top: 1rem;
   min-height: 0;
-  max-height: calc(100vh - 11rem);
-  overflow: hidden;
+  overflow-x: hidden;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding-right: 0.25rem;
+  scrollbar-gutter: stable;
 }
 
 .bib-exam-section + .bib-exam-section {
@@ -1406,11 +1420,6 @@
 }
 
 .bib-exam-topic-list {
-  max-height: min(28vh, 12rem);
-  overflow-y: auto;
-  overscroll-behavior: contain;
-  scrollbar-width: thin;
-  scrollbar-gutter: stable;
   border: 1px solid rgb(226 232 240);
   border-radius: 1.15rem;
   background: rgb(248 250 252);
@@ -1437,9 +1446,13 @@
 
 .bib-exam-actions {
   display: flex;
+  flex: 0 0 auto;
   justify-content: flex-end;
   gap: 0.65rem;
   margin-top: 0.9rem;
+  border-top: 1px solid rgb(226 232 240);
+  background: #fff;
+  padding-top: 0.9rem;
 }
 
 .bib-exam-cancel,
@@ -1833,7 +1846,14 @@
   }
 
   .biblioteca-exam-create-card {
+    width: min(100%, 720px);
+    max-height: calc(100vh - 1rem);
+    max-height: calc(100dvh - 1rem);
     padding: 1rem;
+  }
+
+  #biblioteca-exam-modal .biblioteca-modal-shell {
+    padding: 0.5rem;
   }
 
   .biblioteca-lista-create-card {
